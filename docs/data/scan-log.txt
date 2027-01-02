@@ -3,114 +3,6 @@ frames
   125/195 frames
   150/195 frames
   175/195 frames
-Frames done (0 empty or unavailable).
-Derived 25753 fiscal-Q4 values from annual filings.
-Fetching filing history for 250 flagged companies…
-Scanned 2456 companies; 601 flagged; kept top 250.
-Corroborating 80 flags from their filings…
-Corroboration done: 75/80 flags have validated statements.
-Earnings releases awaiting a 10-Q: 0.
-Foreign-issuer results (6-K): 0.
-Wrote 250 flags (951 KB).
-Latest-filings feed: 523 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
-Fetching 195 XBRL frames (2023Q4–2026Q3)…
-  25/195 frames
-  50/195 frames
-  75/195 frames
-  100/195 frames
-  125/195 frames
-  150/195 frames
-  175/195 frames
-Frames done (0 empty or unavailable).
-Derived 25753 fiscal-Q4 values from annual filings.
-Fetching filing history for 250 flagged companies…
-Scanned 2456 companies; 601 flagged; kept top 250.
-Corroborating 80 flags from their filings…
-Corroboration done: 75/80 flags have validated statements.
-Earnings releases awaiting a 10-Q: 0.
-Foreign-issuer results (6-K): 0.
-Wrote 250 flags (951 KB).
-Latest-filings feed: 514 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
-Fetching 195 XBRL frames (2024Q1–2026Q4)…
-  25/195 frames
-  50/195 frames
-  75/195 frames
-  100/195 frames
-  125/195 frames
-  150/195 frames
-  175/195 frames
-Frames done (1 empty or unavailable).
-Derived 26150 fiscal-Q4 values from annual filings.
-Fetching filing history for 250 flagged companies…
-Scanned 2417 companies; 602 flagged; kept top 250.
-Corroborating 80 flags from their filings…
-Corroboration done: 73/80 flags have validated statements.
-Earnings releases awaiting a 10-Q: 0.
-Foreign-issuer results (6-K): 0.
-Wrote 250 flags (917 KB).
-Latest-filings feed: 514 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
-Fetching 195 XBRL frames (2024Q1–2026Q4)…
-  25/195 frames
-  50/195 frames
-  75/195 frames
-  100/195 frames
-  125/195 frames
-  150/195 frames
-  175/195 frames
-Frames done (1 empty or unavailable).
-Derived 26150 fiscal-Q4 values from annual filings.
-Fetching filing history for 250 flagged companies…
-Scanned 2417 companies; 602 flagged; kept top 250.
-Corroborating 80 flags from their filings…
-Corroboration done: 73/80 flags have validated statements.
-Earnings releases awaiting a 10-Q: 0.
-Foreign-issuer results (6-K): 0.
-Wrote 250 flags (917 KB).
-Latest-filings feed: 513 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
-Fetching 195 XBRL frames (2024Q1–2026Q4)…
-  25/195 frames
-  50/195 frames
-  75/195 frames
-  100/195 frames
-  125/195 frames
-  150/195 frames
-  175/195 frames
-Frames done (1 empty or unavailable).
-Derived 26151 fiscal-Q4 values from annual filings.
-Fetching filing history for 250 flagged companies…
-Scanned 2417 companies; 602 flagged; kept top 250.
-Corroborating 80 flags from their filings…
-Corroboration done: 73/80 flags have validated statements.
-Earnings releases awaiting a 10-Q: 0.
-Foreign-issuer results (6-K): 0.
-Wrote 250 flags (917 KB).
-Latest-filings feed: 513 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
-Fetching 195 XBRL frames (2024Q1–2026Q4)…
-  25/195 frames
-  50/195 frames
-  75/195 frames
-  100/195 frames
-  125/195 frames
-  150/195 frames
-  175/195 frames
-Frames done (1 empty or unavailable).
-Derived 26151 fiscal-Q4 values from annual filings.
-Fetching filing history for 250 flagged companies…
-Scanned 2417 companies; 602 flagged; kept top 250.
-Corroborating 80 flags from their filings…
-Corroboration done: 73/80 flags have validated statements.
-Earnings releases awaiting a 10-Q: 0.
-Foreign-issuer results (6-K): 0.
-Wrote 250 flags (917 KB).
-Latest-filings feed: 513 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
-Fetching 195 XBRL frames (2024Q1–2026Q4)…
-  25/195 frames
-  50/195 frames
-  75/195 frames
-  100/195 frames
-  125/195 frames
-  150/195 frames
-  175/195 frames
 Frames done (1 empty or unavailable).
 Derived 26151 fiscal-Q4 values from annual filings.
 Fetching filing history for 250 flagged companies…
@@ -553,6 +445,114 @@ Earnings releases awaiting a 10-Q: 0.
 Foreign-issuer results (6-K): 0.
 Wrote 250 flags (915 KB).
 Latest-filings feed: 252 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
+Fetching 195 XBRL frames (2024Q1–2026Q4)…
+  25/195 frames
+  50/195 frames
+  75/195 frames
+  100/195 frames
+  125/195 frames
+  150/195 frames
+  175/195 frames
+Frames done (1 empty or unavailable).
+Derived 26151 fiscal-Q4 values from annual filings.
+Fetching filing history for 250 flagged companies…
+Scanned 2417 companies; 602 flagged; kept top 250.
+Corroborating 80 flags from their filings…
+Corroboration done: 73/80 flags have validated statements.
+Earnings releases awaiting a 10-Q: 0.
+Foreign-issuer results (6-K): 0.
+Wrote 250 flags (915 KB).
+Latest-filings feed: 252 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
+Fetching 195 XBRL frames (2024Q1–2026Q4)…
+  25/195 frames
+  50/195 frames
+  75/195 frames
+  100/195 frames
+  125/195 frames
+  150/195 frames
+  175/195 frames
+Frames done (1 empty or unavailable).
+Derived 26151 fiscal-Q4 values from annual filings.
+Fetching filing history for 250 flagged companies…
+Scanned 2417 companies; 602 flagged; kept top 250.
+Corroborating 80 flags from their filings…
+Corroboration done: 73/80 flags have validated statements.
+Earnings releases awaiting a 10-Q: 0.
+Foreign-issuer results (6-K): 0.
+Wrote 250 flags (915 KB).
+Latest-filings feed: 252 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
+Fetching 195 XBRL frames (2024Q1–2026Q4)…
+  25/195 frames
+  50/195 frames
+  75/195 frames
+  100/195 frames
+  125/195 frames
+  150/195 frames
+  175/195 frames
+Frames done (1 empty or unavailable).
+Derived 26151 fiscal-Q4 values from annual filings.
+Fetching filing history for 250 flagged companies…
+Scanned 2417 companies; 602 flagged; kept top 250.
+Corroborating 80 flags from their filings…
+Corroboration done: 73/80 flags have validated statements.
+Earnings releases awaiting a 10-Q: 0.
+Foreign-issuer results (6-K): 0.
+Wrote 250 flags (915 KB).
+Latest-filings feed: 252 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
+Fetching 195 XBRL frames (2024Q1–2026Q4)…
+  25/195 frames
+  50/195 frames
+  75/195 frames
+  100/195 frames
+  125/195 frames
+  150/195 frames
+  175/195 frames
+Frames done (1 empty or unavailable).
+Derived 26151 fiscal-Q4 values from annual filings.
+Fetching filing history for 250 flagged companies…
+Scanned 2417 companies; 602 flagged; kept top 250.
+Corroborating 80 flags from their filings…
+Corroboration done: 73/80 flags have validated statements.
+Earnings releases awaiting a 10-Q: 0.
+Foreign-issuer results (6-K): 0.
+Wrote 250 flags (915 KB).
+Latest-filings feed: 252 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
+Fetching 195 XBRL frames (2024Q1–2026Q4)…
+  25/195 frames
+  50/195 frames
+  75/195 frames
+  100/195 frames
+  125/195 frames
+  150/195 frames
+  175/195 frames
+Frames done (1 empty or unavailable).
+Derived 26151 fiscal-Q4 values from annual filings.
+Fetching filing history for 250 flagged companies…
+Scanned 2417 companies; 602 flagged; kept top 250.
+Corroborating 80 flags from their filings…
+Corroboration done: 73/80 flags have validated statements.
+Earnings releases awaiting a 10-Q: 0.
+Foreign-issuer results (6-K): 0.
+Wrote 250 flags (915 KB).
+Latest-filings feed: 237 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
+Fetching 195 XBRL frames (2024Q1–2026Q4)…
+  25/195 frames
+  50/195 frames
+  75/195 frames
+  100/195 frames
+  125/195 frames
+  150/195 frames
+  175/195 frames
+Frames done (1 empty or unavailable).
+Derived 26151 fiscal-Q4 values from annual filings.
+Fetching filing history for 250 flagged companies…
+Scanned 2417 companies; 602 flagged; kept top 250.
+Corroborating 80 flags from their filings…
+Corroboration done: 73/80 flags have validated statements.
+Earnings releases awaiting a 10-Q: 0.
+Foreign-issuer results (6-K): 0.
+Wrote 250 flags (915 KB).
+Latest-filings feed: 227 filings in the last 48h (10-Q, 10-K, 8-K, 6-K).
 Fetching 195 XBRL frames (2024Q1–2026Q4)…
   25/195 frames
   50/195 frames
